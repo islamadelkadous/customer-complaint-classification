@@ -1,6 +1,6 @@
 # Azure OpenAI Configuration
 AZURE_ENDPOINT = "https://customer-complain-classification-open-ai.openai.azure.com/"
-API_KEY = "BVtstDDYxEOo8SorvSEWxvcacLOyaauyCp0SIz5UmoF1gO2Gx4a1JQQJ99BHACfhMk5XJ3w3AAABACOGpbhG"
+API_KEY = "Your_Azure_OpenAI_API_Key"
 
 # GPT-4o Configurations
 
